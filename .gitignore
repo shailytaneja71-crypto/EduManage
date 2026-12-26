@@ -1,0 +1,19 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+
+# Environment files
+.env
+
+# SQLite database
+db.sqlite3
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+
+# Editor settings
+.vscode/
